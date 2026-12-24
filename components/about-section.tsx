@@ -7,7 +7,7 @@ export function AboutSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-            Наш класс - <span className="text-primary">6 «В»</span>
+            Наш класс - <span className="text-primary">7 «В»</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Современный, активный и успешный класс школы 32.
@@ -34,7 +34,7 @@ export function AboutSection() {
               </div>
               <div>
                 <p className="text-sm text-muted-foreground">Количество учеников</p>
-                <p className="text-2xl font-bold text-foreground">В нашем классе 35 человек</p>
+                <p className="text-2xl font-bold text-foreground">В нашем классе 34 человек</p>
               </div>
             </CardContent>
           </Card>
