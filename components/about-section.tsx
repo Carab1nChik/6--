@@ -53,4 +53,4 @@ export function AboutSection() {
       </div>
     </section>
   )
-
+}
